@@ -1,189 +1,177 @@
 ---
 court: "Tribunal Administrativo de Moçambique"
-date: 2023-12-06
+date: 2023-05-31
 number: ""
-url: "https://portallab.ta.gov.mz/2026/07/2023-plena-rio-acorda-o-n-131-2023/"
+url: "https://portallab.ta.gov.mz/2026/07/2023-plena-rio-acorda-o-n-42-2023/"
 source: "Tribunal Administrativo de Moçambique, portallab.ta.gov.mz (jurisprudência)"
-pdf: "https://portallab.ta.gov.mz/wp-content/uploads/2026/07/Acordao-n.o-131-2023.pdf"
+pdf: "https://portallab.ta.gov.mz/wp-content/uploads/2026/07/Acordao-n.o-42-2023-2.pdf"
 section: "Plenário"
 text_source: "text by OCR (Tesseract 5.4, tessdata_fast, por, 300 dpi) of the scanned PDF the court publishes (no text layer)"
 ---
 
-# Tribunal Administrativo, 2023 &#8211; Plenário &#8211; Acordão n.º 131 2023
+# Tribunal Administrativo, 2023 &#8211; Plenário &#8211; Acordão n.º 42 2023
 
-REPÚBLICA DE MOÇAMBIQUE.
 TRIBUNAL ADMINISTRATIVO
-
 PLENÁRIO
 
-Processo n.º 58/2023 - P
+Processo nº 79/2018.1.º
+ACÓRDÃO 4.º bo) 12823
 
-ACÓRDÃO N.º /2023
+Acordam, em sessão de julsamento no Plenário, os juízes Conselheiros do
+“Tribunal Administrativo:
 
-Acordam, em Plenário, os Juízes Conselheiros do Tribunal
-Administrativo:
+António Diogo Nhampossa e Luís Manuel! Almeida, ambos com os
+demais sinais de identificação nos autos dó processo acima indicado,
+notificados do Acórdão n.º 139/2017, de |4 de Dezembro, da | Subsecção das
+Contas Públicas, proferido na sequência dás irregularidades detectadas no.
+Projecto Water Resources Development, na Direcção Nacional de Obras.
+Públicas, Habitação e Recursos Hidricos, vieram dele apelar, apresentando,
+respectivamente, as alegações de fls. 90 a 93 e fls. 122 a 125 dos autos, que se
+dão por integralinente reproduzidas, para todos os efeitos legais.
 
-A Inspecção Judicial do Conselho Superior da Magistratura
-Judicial, com os demais elementos de identificação constantes
-dos autos do Processo acima indicado, inconformada com o
-teor e sentido do Acórdão n.º 30/2023, de 11 de Maio,
-prolatado pela Primeira Subsecção da Secção de Contas
-Públicas do Tribunal Administrativo em que recusóu o visto ao
-Contrato N.º | 20/1JCSM-UGEA/2022, referente a6
-arrendamento de um imóvel para habitação do Secretário
-Judicial, vem, perante esta instância jurisdicional recorrer da
-mesma, louvando-se nos fundamentos constantes de fls. 70 a
-73 dos autos, cujo conteúdo se dá por integralmente
-reproduzido, para todos os efeitos legais.
+O primeiro co-recorrente alegou que o acórdão recorrido ordenou a
+reposição do valor de 468.994,00MT (quatrocentos e sessenta e oito mil,
+novecentos e noventa e quatro meticais) e aplicou a pena de muita de
+200.000,00MT (duzentos mil meticais), nos termos do artigo 14 da Lei n.º
+14/20H4, de 14 de Agosto, alterada e republicada pela Lei n.º 8/2015, de 6 de
+Cutubro, por não ter procedido com a devida correcção, na gestão do
 
-O processo foi submetido à vista do Ministério Público, tendo, s
-o Digníissimo Magistrado daquele órgão, junto desta instâpóia e
+orçamento do Projecto em referência no exercício económico de 2016, por se
+ter apurado a violação de normas aplicáveis à gestão dos fundos públicos,
+conforme ficou demonstrado no Relatório Final de Auditoria.
 
-jurisdicional, promovido, a fls. 88 dos autos, o seguinte:
+Para sustentar as suas alegações, o apelante instruiu o recurso com o
+justificativo do valor de 211,800,00MT (duzentos é onze mil e oitocentos
+meticais) pago à Layla Decoração & Catering, Lda.
 
-TRIBUNAL ADMINESTRATIVO
+Juntou, igualmente, em sede deste recurso, o justificativo do valor de
+39.926,25MT (winta e nove mil, novecentos e vints e seis Meticais e vinte €
+cinco centavos) pago à Lia & Luana Serviços, Lia, correspondente à despesa
+realizada no âmbito da reunião regional para a validação dos procedimentos de
+notificação de medidas na bacia do Zambeze,
 
-“Examinados ós autos, verifica-se que foi preterida uma
-formalidade, mormente a constituição de advogado, conforme.
-determina o artigo 28, n.º 2 da Lei n.º 14/2014, de 14 dé
-Agosto, alterada e republicada pela Lei n.º 8/20 15, de 6 de
-Outubro.
+Juntou, ainda, o justificativo do valor de 98.268,94 (Noventa e Oito mil,
 
-Nestes termos, e com vista ao prosseguimento dos ulteriores
-tramites, promovo que se notifique o apelante para constituir
-advogado, devendo, ainda, informá-lo da necessidade do
-advogado subscrever as respectivas alegações”.
+duzentos sessenta e oito Meticais e noventa e quatro centavos) pagos à M & T
+Serviços, com a descrição Serviços e Logística do Catering para Actividades do
+Projecto, incluindo a lista dos participantes, concernente à sessão do Conseiho
+Nacional de Águas sobre as Obras complementares da Barragem de
+Corumana.
 
-Deferida a promoção do Ministério Público, o apelado foi
-notificado (vide fls. 90 dos autos), tendo-se pronunciado de fls.
-91 dos autos, alegando, fundamentalmente, o seguinte: a
+Prossegue, alegando que a apresentação tardia dos justificativos deveu-se ao
 
-Para o efeito, por este meio comunica-se que a instituição alvo
-do procedimento é pública o que acarretaria custos pela
-constituição de advogado.
+facto de os mesmos não estarem disponíveis aquando da realização da
 
-O processo foi novamente submetido à vista do Ministério
+auditoria, porque na altura ainda não tinham sido remetidos pelos
+organizádores dos eventos
 
-Público, tendo o Digníssimo Magistrado daquele órgão,
-promovido, a íls. 93 e 94 dos autos, essencialmente, o
-seguinte:
+Termos em que pede que seja anulada à penas dé multa e reposição dos
+valores aciima referidos.
 
-“Ora, suscita-se a questão de saber se o facto de a recorrente
-ser uma instituição pública a isenta da constituição de
-advogado.
+O co-recorrente Luís Manuel Almeida apresentou as suas alegações de ls. 122
+a 125 dos autos, cujo conteúdo se dá por integralmente reproduzidos, para
+todos os efeitos legais.
 
-O artigo 28, n.º 2 da Lein.º 14/2014, de 14 de Agosto, alterada
-e republicada pela Lei n.º 8/2015, de 6 de Outubro, é
-categórico sobre a matéria, não abrindo nenhuma excepção.
+Conclusos os autos, o juiz Relator ordenou aos apelantes para nomearem
 
-Assim, promovo que se notifique a recorrente para satisfazer a
+advogado, o que efectivamente aconteceu (fis. 168). Entretanto, o advogado
+somente subscreveu as alegações de recurso do co-recorrente Antônio Diogo
+INhampossa, conforme avulta de fls. 173 a 175 dos aútos, cujo: conteúdo,
+igualmente, se dá por integralmente reproduzido, para todos os efeitos legais.
 
-douta determinação do despacho de fls. 89 sob cominação
-legal de ver o seu recurso desatendido.
+Continuados os autos com vista do Ministério Público, o Dignissimo
 
-Deferida, a promoção do Ministério Público, o apelante
-ente nde fis. 26 dos. q Ufo) tendo- se
+Magistrado promoveu a improcedência do regurso por que o impetrante veio.
 
-q “TRIBUNAL ADMINISY RÁTIVO.
+Esi
 
-pronunciado de fls. 97 dos autos, alegando, basicamente, o
-seguinte:
+em sede do recurso discutir matéria de natureza factual que deveria ter sido
+esclarecida na fase das diligências probatórias e de exercício do direito de
+defesa, conforme dispõem os artigos ES e 85, n.º 2, ambos da Lei n.º 14/2014,
+de |4 de Agosto, alterada e republicada pela lei n.º 8/2015, de 6 de Outubro.
 
-Para o efeito, tenho a honra de informar que através do Ofício
+Foram colhidos os vistos legais.
+Tudo visto.
 
-n.º 208/1JCSMJ/GIG/2023, de 28 de Julho, recebida nessa
+Em sede do presente recurso, cujo objecto é o Acórdão nº 139/2017, de |4
+de Dezembro, da Il Subsecção das Comtas Públicas, na prática, O apelante veio
+fazer a instrução da prova das despesas consideradas irregulares em sede de
 
-instituição a 28 de Julho de 2023, cuja cópia vai em anexo,
+auditoria, O que conraria a função do recurso de apelação que tem por
 
-esta mstituição, dispensou a constituição de advogado.
+objetivo impugnar, discutir e atacar uma decisão do julgador devido à eventual
+incorrecta interpretação e aplicação da lei.
 
-Em. sede de visto, o Dignissimo Magistrado do Ministério
-Público, junto desta instância jurisdicional, pronunciou-se de
+in casu, a formação de julgamento a quo decidiu nos termos constantes do
+acórdão recorrido por ter sido provada a existência de irregularidades no
+sistema de gestão financeira do. projecto em referência, nomeadamente, a sua
+operacionalização fora do e-SISTAFE e a existência de pagamento de serviços
+sem apresentação de justificativos completos (lista de participantes).
 
-folhas 99 e verso dos autos, promovendo, fundamentalmente,
+É de referir que a auditoria em referência, que teve por objecto as contas do
+exercício económico de 2016, foi realizada de 20 de Fevereiro a 24 de Março
+de 2017, porém, uma das listas de presença, que só agora o apelante juntou,
+refere-se a uma sessão de trabalhos realizada no. dia 23 de junho de 2015, o
+que revela que os gestores tentaram induzir o Tribunal em erro.
 
-que reitera o seu entendimento vertido nó parecer e promoção
-de fls. 93 e 94, promovendo que o recurso interposto não tenha.
-seguimento.
+Além-do mais, o recibo emitido pelo fornecedor data de 4 de Feversiro de
+2016, o que quer dizer que se os gestores tivessem sido diligentes, o processo
+estaria completo à data da auditoria.
 
-Colhidos os vistos legais, cumpre analisar e decidir.
-Questão Prévia.
+Deste modo, conclui esta instância que o recurso interposto não demonstrou
+em que medida a decisão recorrida resulta de má interpretação e aplicação da
 
-O n.º 2 do artigo 28 da Lei n.º 14/2014, de 14 de Agosto,
-alterada e republicada pela Lei n.º 8/2015, de 6 de Outubro,
-determina de forma peremptória que, no Plenário do Tribunal
-Administrativo, a constituição de advogado é obrigatória, ou
-seja, não abre espaço a nenhuma excepção, mesmo sendo uma
-instituição pública, a lei não afasta esta obrigatoriedade.
+tei, senão confirmar as irregularidades detectadas no Relatório Final de
 
-A falta de constituição de advogado, de acordo com o disposto
-na alínea e) do n.º 1 do artigo 494.º do C.P.C., conjugado com
-o n.º 2 do artigo 28 da Lei n.º 14/2014, de 14 de Agosto,
-alterada e republicada pela Lei n.º 8/2015, de 6 de Outubro,
-constitui uma excepção dilatória, o que obsta, à luz do n.º 2 do
-artigo 493.º do Código de Processo Civil, aplicável por força do
-artigo 19 da lei supracitada, a que o Tribunal conheça do
-mérito da causa, dando, consequentemente, lugar à absolvição
+Auditoria, pelo que em nada abala o Acórdão n.º 139/2017, de |4 de
+Dezembro, da li Subsecção das Contas Públicas.
 
-da instância, termos em que acordam os Juízes Conselheiros
+Termos em que, acolhendo o parecer do Ministério Público, deliberam, em
+Plenário, os Juízes Conselheiros do Tribunal Administrativo em negar
+provimento «o recurso de apelação interposto por Amônio Diogo
 
-deste Tribunal, reunidos em Plenário. >
+Nhampossa, e declarar deserto o recurso interposto por Luís Manuel de
+Almeida, por faita de subscrição das alegações de recurso por péssoa
+autorizada a pleitear no Plenário deste Tribunal, em conformidade com a parte.
+final do n.º | do artigo 150.º do Código de Processo Civil.
 
-EN =
-AO (ES ADMINISTRAM 190
+Custas, pelos apelantes, que vão fixadas em 20.000,00MT (vinte mil meticais),
+repartidos pela metade para cada um.
 
-Registe-se e notifique-se.
+Registe-se, notifique-se e publique-se.
 
-Maputo, 6 de Dezembro de 2023
+Lúcia Fernanda Buinga Maximiano do Amaral « Presidente
 
-Os Juizes Conselheiros:
+Ed et
+Pólo Daniel Comogne — Relator
 
-Lúcia Fernanda Buinga Maximiano do Amaral —
+rest tetra
 
-Ped
+as
 
-Sa à “ es E
+veto”
 
-pa rem
+Baia Zefanias Ds Sibanbo
 
-David Zefanias Sibambo
+Coto fem nc EAD:
 
-— AbodiaEas Zaihadine Dauto € hang”
+Aboobacar Zainadine Dauto Changa
 
-ke ulo Daniela Coinbane |
+| Joagfhrimeto
 
-Isabel Cristina Pedro Filipe Nhampossa
+Ed
 
 Rufino Nombora
 
-1 A.
-
-TRIBUNAL.ADMINISTRATIVO”
-
-Presidente
-
-A
-
-ia INT Ê Ná il a A
-his bl Mangu gujo Simbine Pat
-
-Cm
+Amélia Eunice Deolinda Hanasja Simblhe
+Ee Sed 2
 
 Cláudio Eduardo Ernesto Pene
 
-Ep
-
-Nelson Osman José Paulo Jeque
-
 Pelo Ministério Público
-Fui Presente,
 
-ad
+Fui present
 
-Alberto Pauli.
-(Vice-Procurador-Geral da República)
+Alberto Pau o,
 
-SPA
-PA TE
-
-“FPRIBUNAL ALIMINISTRATIVO
+(Vice — Procurador Geral da República)
