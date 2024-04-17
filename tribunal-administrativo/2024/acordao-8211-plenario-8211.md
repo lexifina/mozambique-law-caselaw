@@ -1,288 +1,406 @@
 ---
 court: "Tribunal Administrativo de Moçambique"
-date: 2024-09-04
+date: 2024-04-17
 number: ""
-url: "https://portallab.ta.gov.mz/2026/07/2023-plena-rio-aco-rda-o-n-86-2023/"
+url: "https://portallab.ta.gov.mz/2026/07/2024-plena-rio-aco-rda-o-n-1-2024/"
 source: "Tribunal Administrativo de Moçambique, portallab.ta.gov.mz (jurisprudência)"
-pdf: "https://portallab.ta.gov.mz/wp-content/uploads/2026/07/Acordao-n.o-86-2023.pdf"
+pdf: "https://portallab.ta.gov.mz/wp-content/uploads/2026/07/Acordao-n.o-1-2024.pdf"
 section: "Plenário"
 text_source: "text by OCR (Tesseract 5.4, tessdata_fast, por, 300 dpi) of the scanned PDF the court publishes (no text layer)"
 ---
 
-# Tribunal Administrativo, 2023 &#8211; Plenário &#8211; Acórdão n.º 86 2023
+# Tribunal Administrativo, 2024 &#8211; Plenário &#8211; Acórdão n.º 1 2024
 
 REPÚBLICA DE MOÇAMBIQUE
+
 TRIBUNAL ADMINISTRATIVO
-PLENÁRIO
 
-Processo n.º 90/2021-P
+“LENÁRIO
+ACÓRDÃO Nº >) /2024
 
-ACÓRDÃO N.º (Í. /2023
-Acordam, em Plenário, os Juizes Conselheiros do Tribunal
+PROCESSO N.º 67/2023-P
 
+Acordam, em Plenário, os Juízes Conselheiros do Tribunal
 Administrativo:
 
-ANDRÉ PAULO CUMBE, ora Recorrente, melhor identificado
-nos autos, inconformado com o Despacho do Juiz Relator, de
-2 de Março de 2023, de fls. 175 e 176, que indeferiu
-liminarmente o seu pedido de declaração de nulidade do
-Acórdão n.º 87/2022, de 23 de Novembro, com o fundamento
-na sua apresentação intempestiva, veio, ão abrigo do disposto
-na alínea a) do n.º 1 do artigo 734.º e n.º 1 do artigo 740.º,
-ambos do Código de Processo Civil (CPC), aplicável por força
-do artigo 2 da Lei que regula os Procedimentos Atinentes ao
-
-Processo Administrativo Contencioso (LPPAC), aprovada pela
-
-Lei n.º 7/ 2014, de 28 de Fevereiro, interpor Recurs
-
-O Recorrente apresentou as suas alegações de fis. 179 a 184
-dos autos, que se dão por integralmente reproduzidas para
-todos e demais efeitos legais. No essencial, alega o Recorrente
-que o seu pedido de declaração de nulidade teve por base.o n.º
-3 do artigo 668.º do CPC e não as disposições invocadas no
-douto despacho que, no seu entender, tratou-se de. inferição.
-do Tribunal com base no seu requerimento que é específico,
-pois define de forma clara a sua natureza e fim “declaração de
-
-nulidade do Acórdão n.º 87/2022, de 23 de Novembro”.
-
-Entende, por isso, que ao seu pedido não se aplica o regime
-das reclamações e não existe limite temporal para formular tal
-pedido, até porque se trata de nulidade, que nos termos do
-artigo 286.º do Código Civil (CC) é invocável a todo o tempo e
-
-por qualquer interessado.
+O Fundo Nacional de Desenvolvimento Sustentável, FP,
+abreviadamente (FNDS), com os demais elementos de
+identificação constantes dos autos do Processo à margem
+indicado, inconformácdio com a decisão vertida no Acórdão n.º
+33/2028, de 24 de Maio, prolatado pela Primeira Subsecção da
+Secção de Contas Públicas do Tribunal Administrativo, veio,
+interpor recurso dé apelação, louvando-sé nos fundamentos
 
-O Despacho Recorrido é, no seu entender, nulo por não se ter
-pronunciado sobre o objecto do seu pedido, em violação do n.º.
-2 do artigo 216 da Constituição da República de Moçambique,
-que impõe independência e imparcialidade ao julgador, é da
-alinea d) do n.º 1 do artigo 668.º do CPC.
+que em resumo sé aduzem:
 
-Terminou, pedindo o provimento do recurso, com a declaração
-da nulidade do Despacho Agravado e prosseguimento da
-apreciação do pedido de declaração da nulidade do Acórdão n.º
-87/2022, de 23 de Novembro.
+A nomeação dos mernbros do Conselho de Administração do Ds
+FNDS é eficaz por um mandato de 4 anos, é um acto sujeito a
 
-Continuados os autos com vista ao. Dignissimo Magistrado do
-Ministério Público junto desta instância jurisdicional, exarou
+PN “
+E]
 
-a promoção de fls. 199 a 200 dos autos, que se dão por 1
+termo resolutivo, que caduca com o decurso do tempo. No
+caso, o exercício de funções de Administrador por Júlio César
+Jacenau Costa cessou no dia 6 de Junho de 2022, sem
+
+renovação,
+
+A jurisprudência vertida no acórdão recorrido e a lei apontam
+haver cessação de funções por mero efeito da léi e não por
+manifestação de vontade do órgão, pelo que, no entendimento
+do FNDS, o acórdão encerra em si mesrno uma contradição,
+quando subenteênde a obrigatoriedade de anotação da cessação
+de funções, porquanto não há no caso nenhum acto
+administrativo, mas apenas um facto jurídico (cessação ope
 
-“E PRENCAL, ADMINISTRATIVO
+legis de funções).
 
-integralmente reproduzidas, tendo promovido, em síntese, a
+Nos termos do n.º 1 do artigo 71 da Lei n.º 14/2014, de 14 de
+Agosto, alterada e republicada pela Lei n.º 8/2015, de 6 de
+Outubro, são submetidos a mera anotação os actos não
+sujeitos a visto que a lei determina, sendo que no caso em
+apreço não há acto nenhum, e nem a lei exige que haja algum
 
-improcedência do recurso, por falta de fundamento legal e a
+acto de cessação.
 
-manutenção do Despacho impugnado, por estar esgotado o
+O FNDS, FP, entende que o séntido e alcance da proibição de
+fazer negócios com a entidade pública em que prestou serviço
+o ex-servidor público, prevista na alínea c), do n.º 2, “prestar
+qualquer tipo de-serviço” e “prestador de serviços”, constantes
+nas alíneas a), e b), do n.º 2, ambos do artigo 46 da Lei n.º
+16/2012, de 14 de Agosto (Lei de Probidade Pública), que
+serviu de base ao Acórdão n.º 33/2023, devem ser aferidos
+tendo em atenção outros preceitos da mesma lei e de outros —
+diplomas legais. e
 
-poder cognitivo do tribunal, ao abrigo da alínea a) do n.º 1 do
-artigo 164 da LPPAC, conjugado com a alínea a) do n.º 2 do
-artigo 3 e artigo 25 da Lei n.º 24/2013, de 1 de Novembro,
-alterada e republicada pela Lei n.º 7/2015, de 6 de Outubro.
+A proibição da alínea c), do n.º 2 da dei acima referida, abrange. / / |
 
-Foram colhidos os vistos legais dos Venerândos Juizes
+fazer negócios; entendida como umaractividade cujo exercício Eu
 
-Conselheiros adjuntos.
-Cumpre apreciar e decidir.
+aaa A
 
-Atento aos autos, constata-se que o Recorrente interpôs
-recurso de agravo sobre o Despacho do Juiz Relator, nos
-termos do n.º 4 do artigo 20 da LPPAC, por entender que o
-mesmo não conheceu do objecto do seu pedido que é específico
-- à declaração de nulidade nos termos do n.º:3 do artigo 668.º
-do CPC. Acrescenta que, por se tratar de nulidade, pode ser
-arguida a todo o tempo não se aplicando o regime da
+TRISRANAL ADMINISTRATIVO
 
-reclamação.
+pressupõe uma organização de factores de produção para o
+exercício de uma activicado económica destinada à produção
+para a troca sistemática e vantajosa, em conformidade com o
+n:º 1 do artigo 3 do Código Comercial, deixando de fora o
+simples prestador de serviço, no caso, prestação de consultoria
 
-Sobre o pedido do Recorrénte, convém lembrar, a título de
-introito, que das decisões judiciais pode-se reagir por meio de.
-reclamação e recurso. Começando por este último aspecto,
-como aliás, refere e bem o Dignissimo Magistrado do Ministério
-Público nesta Instância, está esgotado o poder cognitivo do
-tribunal, ao abrigo da alínea a) do n.º 1 do artigo 164 da
-LPPAC, conjugado com a alínea a) do n.º 2 do artigo 3 e artigo
-25 da Lei n.º 24/2018, de 1, q Novembro, alterada e
+a-título individual.
 
-TRIBUNAL ADMINISTRATIVO
+A aplicação da proibição de fazer negócio ao contrato cujo visto
+foi recusado vai para além da ratio legis, uma vez que resulta,
+da Cláusula 4 do Contrato, que a prestação de serviços de
+assessoria corresponde a uma actividade económica que não é
+autonomizável do próprio contratado, que se subordina ao
+coordenador do projecto, realiza tarefas não com o ENDS, mas
+nas instalações deste e no horário de trabalho do mesino,
+aufere remuneração coriorme regras do Banco Mundial como
 
-republicada pela Lei n.º 7/2015, de 6 de Outubro, pelo que a
-Acórdão recorrido não admite recurso ordinário. De igual
-modo, não se encontram preenchidos os requisitos do artigo
+contrapartida dos scrvigos prestados:
 
-180 da LPPAC relativos ao recurso extraordinário de revisão.
+As alíneas 1), m), 5), e qi, don.” 3 do artigo 3 da Lein.º 16/2012
+de 14 de Agosto, procíom um elenco de servidores públicos
+que, quando ccssuirn de funções em comissão de serviço
+continuam ou podem centinuar de imediato na qualidade de
+Agentes do Estado «1 prestar actividades nas mesmas
+entidades, como acontece com o Director Nacional, Director
+Geral e outros servidores públicos. Entende, por isso, o FNDS
+que, nos termos do ,º 1 do artigo 10 do Código Civil, o
+Contrato n.º s5/C/0NDS/PGIARN/22, cujo visto foi
+recusado, o objecio cd: mesmo. corresponde a uma vaga de
+Especialistã de coiciu ct: valor no âmbito do projecto de Gestão.
+Integrada de Agricuityra e Recursos Naturais, sendo que o
 
-Assim, da aplicação conjugada da alínea d) do n.º 1 do artigo
-20 e do n.º 3 do mesmo artigo, da LPPAC, contrariamente à .
-norma invocada ce designação feita pelo Recorrente, está-se em
-presença de uma reclamação para a conferência e não de
-recurso para a formação de julgamento porque houve
-indeferimento de um requerimento do Recorrente. Esta é
-também consequência da aplicação do princípio segundo o
-qual, o juiz não estã sujeito às alegações das partes quanto à
-indagação, interpretação e aplicação das regras de direito,
-como prevê o artigo 664.º do CPC, aplicável por força do artigo
-2 da LPPAC.
+preenchimento cia vago cbscrva o regime de contrato de
 
-Ultrapassada a questão do meio processual, cumpre analisar
-os fundamentos apresentados pelo Recorrente. Assim, importa
-frisar que a disposição do n.º 3 do artigo 668.º do CPC invocada
-pelo impetrante refere-se tanto à possibilidade de recurso
-como à de reclamação, restringindo a reclamação para os
+$
 
-casos quando a decisão é inadmissível recurso ordinário.
+prestação de serviço de consultoria sujeito ao Regulamento de
 
-A referência a recurso ordinário deve ser interpretada em
-moldes tais que inclui a irrecorribilidade da decisão porque o
-legislador assim o previu, como, também, quando se trata de
+TRIBUNAL ATMINISTRATIVO
 
-uma última instância, como é o caso. É que, o Plenário do
+Aquisições para Mutuários de operações de iinanciamento dos
 
-Tribunal Administrativo é, na jurisdição administrativa, E]
+projectos de investimento do Banco Mundial.
 
-alinea a) do n.º 1 do artigo 164 da LPPAC e da alínea a) do n.º
-2 do artigo 3 e artigo 25 da Lei n.º 24/2013, de 1 de Novembro,
-alterada e republicada pela Lei n.º 7/2015, de 6 de Outubro , e
+Considerando o sentido e alcance da proibição prevista na
+alínea c), do n.º 2 do artigo 46, e apiicação analógica das
+alíneas 1), m), 0) e q), do n.º 3 do artigo 3, ambos da Lei n.º
+16/2012, de 14 de Agosto, o FNDS requer a revogação do
 
-da decisão por si proferida não há lugar a recurso.
+acórdão recorrido e à concessão do visto.
 
-Não havendo lugar a recurso, deve aplicar-se a primeira parte
-do n.º 3 do artigo 668.º do CPC, que exige que a arguição de
-nulidades seja feita perante o tribunal que proferiu a decisão,
+As demais alegações dão-se por integralmente reproduzidas
+para todos os efeitos legais.
 
-neste caso, o Plenário do Tribunal Administrativo.
+Os autos foram à vista do Ministério Público, tendo o
+Digníssimo Magistrado junto desta instância jurisdicional se
+pronunciado de fis. 137 a 138 dos autos, no sentido de não
+haver dúvidas que 0 negócio (Contrato n.º
+85/ IC/FNDS/PGIARN/22), celebrado entre FNDS e Julio
+César Jacenau Costa, ex-servidor público, em benefício deste
+antes de perfazer 2 anos após a cessação de funções, viola o
+previsto na alínea c), do n.º 2 do artigo 46 da Lei n.º 16/2012,
+de 14 de Agosto (Lei de Probidade Pública); concluiu
+promovendo a improcedência do recurso com a consequente
 
-Do ponto de vista do meio processual apresentado no
-Despacho impugnado, trata-se de uma reclamação e não de
-um recurso, como o Recorrente insiste em afirmar, tema acima
+manutenção e confirmação do acórdão recorrido.
 
-escalpelizado.
+Foram colhidos os vistos legais. Importa agora, analisar e
 
-Para apreciação dos meios de impugnação, os tribunais estão
-obrigados a verificar aspectos relacionados com os
-pressupostos do referido meio. Neste exercicio, o Tribunal
-deve, desde logo, aquilatar da legitimidade, do prazo e, só
-depois de reunidos os primeiros dois pressupostos, dos
+decidir.
 
-fundamentos.
+O presente recurso foi interposto pelo Fundo Nacional de
 
-No caso, é indubitável que o Recorrente tem legitimidade para
+Desenvolvimento Sustentável (FNDS), representado pelo
 
-apresentar a sua reclamação.
+respectivo Presiderite do Conselho de Administração, Cláudio | IA |
+André Borges, contra o Acórdão n.º 33/2023, de 24 de Maio, / | |
+prolatado pela Primeira: Subsecção da Secção de Contas ) | IN ;
 
-Olhando, então, para o prazo, a pergunta que se coloca é: qual
+TT FEIA
 
-é o prazo para apresentação de tal reclamação?
+. f + TRINUNAL ADMINISTRATIVO
 
-Antes de responder à questão, importa clarificar que o
-Impetrante entende que aos
+Públicas do Tribunal Administrativo, que recusou o visto. ao
+contrato celebrado entre Júlio César Jacenau da Costa, ex-
 
-£ EA A
-hos z ! ta 7) AR
+x
 
-ss “7a a
-open cerotE “TRIBUNAL ADMINISTRATIVO
+Administrador do END: ora contratante, com fundamento na
+alinea aj, do artigo 77 da Lei n.º 14/2014, de 14 de Agosto -
+Lei de Organização, Puncionamento e Processo da Secção de
+Contas Públicas de Tribunal Administrativo, alterada e
 
-regime geral do CC que não fixa prazo, nos termos do artigo
-286.º. Todavia, cumpre a esta instância esclarecer que não
-está em discussão um direito de natureza substantiva que leve
+republicada pela Lei n.º 8/2015, de 6 de Outubro.
+No cerne do litígio está x interpretação divergente dos conceitos
+“proibição de fazer regócio”, “anotação da cessação do
 
-a que se cogite sobre tal prazo, como o Recorrente o fez.
+mandato do ex-Administrador”, pelo Tribunal Administrativo e
 
-É inequívoco que, neste caso, se está em presença de prazo
-processual que deve sempre existir sob pena de insegurança e
-incerteza das decisões judiciais que se pretendem estáveis. O
-feito do Recorrente é apreciado na Jurisdição Administrativa e
-em sede do contencioso administrativo, pelo que são estas as
+a natureza do negócio objecto de proibição pela Lei de
 
-regras que se aplicam ao caso.
+Probidade.
 
-Por isso, ao abrigo do artigo 10 da LPPAC, para a apreciação
-de reclamações, o prazo supletivo é de cinco dias, de resto,
-coincidente com o que dispõe o artigo 153.º do CPC, que é
+O apelante discorda dos fundamentos do acórdão recorrido, e
+esgrime argumentos. otravés dos quais defende que o sentido é
+alcance da expressão “negócio” constante do contrato cujo
+visto foi recusado, tem a ver, desighadamente, com a
+Estratégia de Melhoriu le Ambiente de negócio, aprovada pela
 
-aplicável apenas no caso de falta de previsão na LPPAC.
+Resolução n.º 3/2005, «le 29 de Maio.
 
-Recorde-se que o Recorrente foi notificado do Acórdão
-prolatado por este Tribunal no dia 6 de Fevereiro de 2023 e
-apresentou a sua reclamação no dia 20 de Fevereiro de 2028,
+No entender do apelante, a prestação de serviços de assessoria,
+pelo contratado, corresponde a uma actividade económica, não
+devendo aplicar-se o regime da proibição, previsto na lei de
+probidade que serviu de base para a recusa do visto ao
+contrato, considera o apelante que a invocação da proibição vai
+para além da ratio legis.
 
-portanto, passados 14 dias.
+Sucede que, para o “ri unni, a sua convicção relativamente à
+proibição de fazer negúsio ao ex-servidor Público tem por base
 
-Não tendo areclamação sido apresentada dentro do prazo, esta
-instância não tem como apreciar os fundamentos
-apresentados pelo Impetrante, porque a consequência da
-extemporaneidade é mesmo o indeferimento do requerimento,
+legal à alínea ch Gun”? do artigo 46 da Lein.º 16/2012, de
 
-ao abrigo da primeira parte do n.º 3 do artigo 687.º CPC,
+14 de Agosto (Lei de Protidado pública), segundo o qual “no.
 
-a
+periodo de 2 anos, cortados da data da cessação de. funçõ
 
-aplicável por força do artigo 2 da LPPAC.
+públicas, qualquer que seja a causo, O cumsesicior público está
+proibido de fazer negócio para si ou intermediação de negócios
+a favor de terceiros com a entidade pública em que prestou
 
-Ra ,
+serviços”.
 
-x Ea PE
-PAN TE
+De referir, no caso sub judice, que a retusa do visto ao contrato
+foi antecedida de solicitação de informação relativa à cessação
+da função de Administrador no FNDS, que o ora contratado
+vinha exercendo nã entidade agora contratante, função cujo
+titular é servidor público, nos termos da alinea 1), do n.º 3,
+conjugado com os n.ºs 1 e 2, todos do artigo 3 da Lei de
 
-“FRIBUNAL ADMINISTRATIVO:
+Probidade Pública, vide a ils. 28 dus autos,
 
-Termos em que, os Juízes Conselheiros do Plenário deste
-tribunal decidem indeferir a reclamação, por
-extemporaneidade da sua apresentação, € manter o Despacho
+O contratado, antes exercera a função ce Administrador do
+FNDS (Fundo Público), previsto na alinea u), do ja referido n.º
+3 do artigo 3 do diploma legal supra indicado, tendo sido
+designado por uma entidade pública (Ministro da Terra,
+Ambiente e Desenvolvimento Rural), conforme se prova através
+do título de provimento datado de 6 de Dezeimbro de 2017,
+constante de fls. 20 dos autos, portanto, a nomeação obedeceu
 
-recorrido, nos seus precisos termos.
+o comando legal da alínea k), do n.º 2 do artigo 6 do Decreto
 
-Custas pelo Recorrente fixadas em 15.000,00MT (quinze mil
+n.º 6/2016, de 24 de Fevereiro, que cria o Fundo Nacional de
+Desenvolvimento Sustentável (FNDS).
+Em resposta à solicitação do Tribunal, v FNDS através do ofício
+com a referência FNDS/PDI-DGP/023.4/"=NDS/23, de 16 de
+Janeiro, constante a fls. 27 dos autos, aduziu que “o mandato
+de Júlio César Jacenau da Costa expirou por força da lei, não.
+tendo sido reconduzido”, argumen:: que consta do articulado > ao
+3 das alegações dó apelante, vide a fis. 3 dos autos. f
+f
 
-Meticais).
-Registe-se é notifique-se.
+A resposta não foi acompanhada de nenhuma prova da [d
 
-Maputo, 18 de Outubro de 2023.
+Po)
+cessação de funções, condicionanic da viabilização da | |
 
-TIS) ido =,
+RU A A TRIBUNAL ADMINISTRATIVO
 
-Lúcia Fernaúda E inga Maximiano do Amaral — Presidente
+concessão do visto impetrado, segundo o acórdão recorrido,
 
-. AS, esmo fas rmçenoo q
-Nelson Osman José Paulo Jeque - Relator
-:
-4
+constante a fis. 16 dos autos.
 
-2.
-Ê
-É
-k
+Não tendo sido remetida ao Tribunal a prova de cessação da
+função de Administrador, por insistência, o apelante foi
+notificado, pela segunda vez, para remeter o despacho de
+cessação, tendo, porém, o FNDS optado por reproduzir o
 
-Januário Fernando Guibunda
+conteúdo da resposta enterior.
 
-TRIBUNAL, ADMINISTRATIVO
+Entretanto, assente cp o mandato do Administrador é de 4
+anos, com efeitos a partir da sua designação em 6 de Dezembro
+de 2017, por um lado, e por outro, que o contrato em crise foi
+celebrado no dia 2 de Outubro de 2022, antes, portanto, de
+dois anos após a cessação de funções, o ex-servidor público
+estava por lei impedido de realizar negócio pára si ou
+intermediação de negócios a favor de tércciros com a entidade
 
-“Aboobacar Zainadiné Dauto Changa
+pública em que antes prestou serviço como servidor público.
 
-/ +
+É, pois, evidente que. tendo a entidade FNDS celebrado
+contrato com o seu ux-servidor público antes do período
+permitido, violou.o devor previsto na alínea c), do n.º 2 do artigo
+46 da Lei de Probidade I"ública, do que resulta na nulidade do
+contrato, ao abrigo dia alinca a), do artigo 77 da Lei n.º
 
-Rufino Nombora
+14/2014, de 14 de Agosto, alterada e republicada pela Lei n.º
+8/2015, de 6 de Outubro, como fundamenta o acórdão
 
-Manuel Pascoal teses
+recorrido.
 
-NAmélia E AR nós FirdaÓ ss nine
+Vai prejudicada a anulise da pretensa retrovactividade fundada
+na alegação de que a proibição prevista na alínea c), do n.º 2
+do referido artigo 46 do diploma legal fica afastada por efeito
+da retroatividade do visto A cata da tomada de posse, 17 de
+
+Dezembro de 2017 (vin de lis. 192 € 135 dos auútos).,
+
+Na verdade, no caso em apreço, « visio Íoi concedido
+posteriormente à tomada de posst, e, ms termos do artigo 61
+da Lei n.º 14/2014, de 14 de Agosto, uciuIbia € republicada
+pela Lei n.º 8/2015, de à de Outubro, “o visto constitui um acto
+jurisdicional condicivnante da eficâcia poll cios qetos e mais
+instrumentos legalmente sujeitos à fiscalização prévia”.
+Diversamente do disposto nó n.º 1 do srtigo 75 da mesma lei,
+este preceito legal não abre espaço pai a retroactividade do
+
+visto, como o apelante alega a fls. 13) «us autos.
+
+O apelante alega que o contratudo só «vali actividades de
+Ba Ci
+
+consultoria nas instalações do FNDS, ras vucdece a regras e
+
+aufere contrapartidas dos serviços prést.idos, utravés do fundo
+
+do Banco Mundial.
+
+O Tribunal, nesta instância, enterule «o tal cacto não afasta a
+proibição prevista na alinea e), don.” 2 «o já roiviido artigo 46
+da Lei de Probidade Pública, dado que » cuntrato foi celebrado
+
+antes dos dois anos após a cessação dc unçÕões.
+
+Outrossim, o legislador deixa claro no reírrido n.º 2 que
+qualquer que seja a causa, 0 ex-Serviuo. Pabtico está proibido
+antes dos 2 anos fazer negócio para s!, vu intermediar à favor
+de terceiros com a entidade pública «.1 que prestou serviço.
+Importa referir que a lei não esptcifiuu « natureza do negócio
+não cabendo ao aplicador especilicá-lo «cmo pretende fazer o
+apelante, que caracterizã-o, invocando s rr.” 2 do artigo 3 do
+
+Código Comercial.
+
+Relativamente à necessidade de anotsção da cessação de
+
+funções, o apelante alega que, “o ucérdião do exigir tal
+
+Í
+
+“GRESUINAL ACGMINISTRATESG:
+
+procedimento encerra uma contradição, porque o n.º 1 do artigo
+71 da lei de Organização, Funcionamento e Processo da Secção
+de Contas Públicas do Tribunal Administrativo só sujeita à
+anotação actos não sujeiios a visto, sendo que no caso em
+apreciação, por não se tratando de acto administrativo, mas,
+
+apenas, um facto jurídico (eessação de funções ope legis)”.
+
+O apelante, ao alegar no sentido em que o faz, contradiz-se,
+pois, juntou aos autos um título de provimento que, por si só,
+
+é um acto adiministratívo.
+
+Destarte, pelos fundarmerios expressos no acórdão recorrido e
+que na plenitude sé scolhem nesta instância, improcedem “in
+totum” as alegações do apelante, e, consequentemente, o
+recurso jurisdicional interposto, tendo a instância a quo feito
+correcta subsunção do direito ao concluir pela violação da
+
+alínea c), do n.º 2 do ariigo 46 da Lei de Probidade Pública.
+
+Nestes termos, acolhendo a douta promoção do Ministério
+Público, os Juízes Conselheiros acordam em negar provimento
+ao recurso interposto pelo Fundo Nacional de Desenvolvimento
+Sustentável, FP, por alta de fundamento legal,
+
+consequentemente, manter o acórdão recorrido.
+Sem Custos, por deles estar isento 0 anclante.
+Registe-se e notifique-so.
+
+Maputo, 17 de Abril ce 2004.
+
+Lúcia Fernanda Buin gr
+
+ED,
+
+TRIBUHAL ADMINISTRATIVO
+
+DA
+
+melo - Relator
+
+Januário Fernando CGiuysinda
+
+as, c
+ade
+
+Amilcar My) ovo
+
+David Zefanias Sibuinho
 
 Cláudio Eduardo Ernesto Pene
 
-Pelo Ministério Público,
+ENISTRATIVO
 
-Fui presente .
+4 0 E A
 
-Alberto Paulo tcp,
+4
 
-Dum
+Nelson Osman José Polo Jeque
 
-Vice-Procurador-Geral da República
+Pelo Ministério Público
+Fui pres nte, ( N
 
-À SPA.
+Dr. Alberto Paulo ERG
 
-“TRIBUNAL ADMINISTRATIVO
+Vice-Procurador-Gerul do República
+
+E
+
+TRIBUNAL ADMINISTRATIVO
