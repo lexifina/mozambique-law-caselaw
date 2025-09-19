@@ -1,0 +1,11 @@
+{
+  "path": "mozambique/national/caselaw",
+  "name": "Mozambique: case law",
+  "language": "pt",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "mz/national/caselaw",
+  "coverage": "254 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
