@@ -1,0 +1,193 @@
+---
+court: "Tribunal Administrativo de Moçambique"
+date: 2026-09-04
+number: "93/2026"
+url: "https://portallab.ta.gov.mz/2026/12/2026-ps-acordao-n-o-93-2026/"
+source: "Tribunal Administrativo de Moçambique, portallab.ta.gov.mz (jurisprudência)"
+pdf: "https://portallab.ta.gov.mz/wp-content/uploads/2026/12/Acordao-n.o-93-2026.pdf"
+section: "3a Secção"
+process: "PRC/SC/PS/2026/6570"
+rapporteur: "Ivan Agnelo Maluarte Pedro"
+text_source: "text by OCR (Tesseract 5.4, tessdata_fast, por, 300 dpi) of the scanned PDF the court publishes (no text layer)"
+---
+
+# Tribunal Administrativo, 2026-PS- Acórdão n.º 93/2026
+
+Ma,
+
+REPÚBLICA DE MOÇAMBIQUE
+
+TRIBUNAL ADMINISTRATIVO
+II SECÇÃO
+ISUB-SECÇÃO
+ACÓRDÃO N.º 93 /2026
+
+Processo n.º PRC/SC/PS/2026/6570
+
+Acordam, em sessão de julgamento, os Juízes Conselheiros da Primeira
+
+Subsecção da Secção de Contas Públicas do Tribunal Administrativo.
+
+O Ministério da Justiça, Assuntos Constitucionais e Religiosos submeteu à
+fiscalização prévia deste Tribunal, em 12 de Fevereiro de 2026, o Título de
+Provimento Provisório da candidata Rebeca Francisco José Manteiga, para a
+
+carreira de Técnico, Classe E, do quadro de pessoal daquele Ministério.
+Dos Factos
+
+Da análise dos autos, verificou-se que O processo não se encontrava
+devidamente instruído, por subsistirem insuficiências documentais e questões.
+carecidas de esclarecimento, susceptíveis de obstar ao exercício da fiscalização
+
+prévia,
+
+Em conseguência, os autos foram devolvidos à Entidade, através dos Ofícios n.ºs
+4561, 7371, 9209 e 12416/3.2 V/T A/SC/221/2026, na sequência dos despachos
+de 18 de Março, 6 de Maio, 3 de Junho e 17 de Julho, respectivamente, para
+
+suprimento das deficiências detectadas.
+
+: cre “A SA
+É TRIBLINAL Ati RISTRATIVO
+
+Em sintese, foi solicitada à Entidade a ctarificação das razões que determinaram
+o provimento de candidatos classificados em posições muito além do número
+de vagas initialménte previstas para a carreira, bem como a demonstração de
+que, no respectivo provimento, foi observada a ordem de classificação final
+
+estabelecida no concurso de ingresso.
+
+Para o efeito, foi igualmente determinada a junção de prova documental da
+desistência dos candidatos posicionados em lugares precedentes aos dos
+nomeados, bem como dos actos e diligências reatizados para a sua notificação,
+incluindo, entre outros elementos, notificações formais ou publicitação por
+
+editais, nos termos legalmente exigidos.
+
+Na última devolução, por despacho de 17 de Julho de 2026, foi especificamente,
+solicitada a clarificação do critério adoptado na selecção dos candidatos
+subseguentes, com demonstração da observância da ordem de classificação,
+bem como da correspondência entre os candidatos nomeados e o número de
+
+vagas disponíveis.
+
+Não obstante as sucessivas devoluções e notificações, a Entidade procedeu ao
+reenvio dos autos sem, contudo, satisfazer integralmente as solicitações deste
+
+Tribunal.
+Apreciando
+
+A apreciação da legalidade do acto submetido à fiscalização prévia deve ser
+efectuada, essencialmente, à luz da Lei n.º 14/2014, de 14 de Agosto, alterada e
+republicada pela Lei n.º 8/2015, de 6 de Outubro, e revista pela Lei n.º 13/2024,
+de 19 de Junho (LOFPSCP), do Estatuto Geral dos Funcionários e Agentes do
+
+Estado, aprovado pela Lei n.º 4/2022, de 11 de Fevereiro (EGFAE) e o respectivo
+
+TRIBUNAL ADMINISTRATIVO
+
+Regulamento do Estatuto Geral dos Funcionários e Agentes do Estado,
+
+aprovado pelo Decreto n.º 32/2023, de 8 de Junho (REGFAE).
+
+Resulta provado nos autos que, por despacho da então Ministra da Justiça,
+Assuntos Constitucionais e Religiosos, de 3 de Maio de 2023, foi aberto o
+Concurso de Ingresso n.º 001/MJCR/DRH/022.1/2023, para-o provimento de 138
+vagas, das quais 79 destinadas à carreira de Técnico, na categoria de Técnico
+Administrativo, com validade de três anos, nos termos do artigo 7 dó REGFAE,
+tendo a lista definitiva de classificação sido publicada no Boletim da República
+
+nº 1,1 Série, de 2 de Janeiro de 2024.
+
+Posteriormente, por via da Informação-Proposta, sem número, de 14 de Janeiro
+de 2026, foi autorizada a admissão de mais 34 candidatos, sendo 18 para
+Conservadores e Cartórios/Notários, sem indicação da respectiva carreira ou
+perfil, 15 para Conservadores e Notários Superiores, formados no VII Concurso
+
+de Formação, e 3 para Defensores Públicos.
+
+Note-se que o referido documento faz menção da distribuição de vagas pelas
+carreiras de Técnico Superior N1, Técnico. Profissional, Técnico e Assistente
+Técnico, mas, não especifica o número de vagas por carreira e nem estabelece
+qualquer correspondência entre essas vagas e os candidatos cuja admissão foi
+
+autorizada.
+
+Resulta igualmente provado que o candidato nomeado encontra-se classificado
+na 246.º posição. Considerando as 79 vagas inicialmente previstas para a carreira.
+de Técnico, o seu provimento exigia a demonstração de circunstâncias
+legalmente relevantes que justificassem a preterição dos candidatos melhor
+
+classificados, conforme estabelecido no n.º 1 do artigo 4 do REGFAE. ;
+
+Mesmo admitindo, por mera hipótese, que as 18 vagas adicionais fossem afectas
+à carreira a que o provimento se refere, as vagas. não deveriam, em princípio,
+ultrapassar a 97.2 posição. Portanto, resulta a impossibilidade do: provimento
+
+sem a preterição de outros candidatos melhor classificados.
+
+Outrossim, não resulta dos autos prova das desistências, das diligências de
+notificação dos candidatos precedentes ou de qualguer outro fundamento que.
+justificasse a alteração da ordem de classificação, nos termos do artigo 59 do
+
+EGFAE.
+
+Ademais, apesar das sucessivas devoluções, a Entidade não demonstrou a
+regular observância da ordem de classificação, nem apresentou elementos
+suficientes que justificassem o provimento da candidata classificada na 237.º
+
+posição.
+
+Portanto, não se afiguram demonstrados os pressupostos da legalidade do acto
+
+da nomeação submetido à fiscalização prévia.
+
+No caso em apreciação, as irregularidades evidenciadas nos autos traduzem a
+inobservância de normas e princípios aplicáveis, designadamente, os artigos 6,
+7, 13, 34 e 59, todos do EGFAE e comprometem a legalidade do acto submetido
+à fiscalização prévia, configurando, consequentemente, fundamento para a
+
+recusa do visto, nos termos da alínea a) do artigo 77 da LOFPSCP.
+
+Pelo que, justifica-se a recusa do visto, sem prejuízo da eventual renovação do
+procedimento, caso se mostrem sanadas as irregularidades, nos termos do n.º 6
+
+do artigo 78 da LOFPSCP.
+
+Decidindo + R
+
+TRIBUNAL ADMINISTRATIVO
+
+Nestes termos, e com fundamento nos factos é normas acima expostos,
+acordam os Juízes Conselheiros deste Tribunal em denegar o visto ao acto de
+
+nomeação provisória objecto de fiscalização prévia nos presentes autos.
+
+A Entidade pode, querendo, interpor recurso, no prazo de 10 (dez) dias a contar
+da notificação do presente Acórdão, nos termos do nº 1 do artigo 79,
+
+conjugado com o n.º 1 do artigo 119 da LOFPSCP,
+
+Registe-se e notifique-se.
+
+Maputo, 4 de Setembro de 2026.
+
+fluarte Pedro - Relator
+
+Ivan Agnelo M
+
+Januário Fernando Guibunda
+AE ip lanhique
+
+Pelo Ministério Público
+
+ais
+
+too Selemane Sefo
+
+(Procurador - Geral Adjunto)
+
+5
+dA.
+
+TRIBUNAL ADSUNISTRANIVO
